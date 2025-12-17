@@ -1,5 +1,7 @@
 🎵 Spotify Top 50 World – Data Analysis Dataset
 
+🔗 Project Link: https://shorturl.at/mQkFw
+
 This repository contains the Spotify Top 50 World dataset, representing the most streamed songs globally on Spotify. The dataset includes key musical and popularity attributes that help analyze global music trends and listener preferences.
 
 It covers information such as:
